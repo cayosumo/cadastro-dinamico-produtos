@@ -1,0 +1,9 @@
+# PHP
+/vendor/
+composer.phar
+.env
+
+# Sistema
+.DS_Store
+Thumbs.db
+*.log

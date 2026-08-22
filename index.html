@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Cadastro de Produtos - Passo 1</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            max-width: 500px;
+            margin: 60px auto;
+            padding: 0 20px;
+        }
+
+        h2 {
+            color: #1e40af;
+        }
+
+        input,
+        button {
+            padding: 10px;
+            font-size: 16px;
+            border-radius: 6px;
+        }
+
+        input {
+            border: 1px solid #ccc;
+            width: 100%;
+            box-sizing: border-box;
+            margin-bottom: 12px;
+        }
+
+        button {
+            background: #1e40af;
+            color: white;
+            border: none;
+            cursor: pointer;
+        }
+    </style>
+</head>
+
+<body>
+
+    <h2>Cadastro de Produtos</h2>
+
+    <form method="post" action="cadastro.php">
+        <label>
+            Quantos produtos deseja cadastrar:
+            <input name="nro" type="number" min="1" required>
+        </label>
+        <button type="submit">Continuar</button>
+    </form>
+
+</body>
+
+</html>
